@@ -20,30 +20,33 @@
   Admin can add, update, or remove dishes from the menu.
 
 ## Activity Diagrams
+### Activity Diagram 1: Order Placement
 ![Activity Diagram 1: Order Placement](https://github.com/user-attachments/assets/0743f4e3-fb1e-4617-9c49-75b6279ff4f6)
-
+### Activity Diagram 2: Reservation Process
 ![Activity Diagram 2: Reservation Process](https://github.com/user-attachments/assets/0c4481aa-31cd-468a-9c04-567edc49aac9)
 
 ## Class and Object Diagrams
+### Class Diagram 1: User and Order
 ![Class Diagram 1: User and Order](https://github.com/user-attachments/assets/50d28e44-cff5-497b-a015-c3ad8ccfe9e7)
-
+### Class Diagram 2: Menu and Dish
 ![Class Diagram 2: Menu and Dish](https://github.com/user-attachments/assets/3c705547-c6d6-4328-8b0d-c369e14062ec)
-
+### Class Diagram 3: Payment
 ![Class Diagram 3: Payment](https://github.com/user-attachments/assets/a83d3c9b-ecb8-4250-afb2-38956259961b)
-
+### Class Diagram 4: Reservation
 ![Class Diagram 4: Reservation](https://github.com/user-attachments/assets/ca9eaab1-6cc6-4767-a5d6-1ee7ece34a86)
-
+### Class Diagram 5: Offer
 ![Class Diagram 5: Offer](https://github.com/user-attachments/assets/f576c5b5-7e83-4632-b7fb-6034005a1076)
 
 ## Sequence Diagrams
+### Sequence Diagram 1: Order Placement
 ![Sequence Diagram 1: Order Placement](https://github.com/user-attachments/assets/d8e979e1-6a67-445a-ac1a-59aa933926b4)
-
+### Sequence Diagram 2: Reservation Confirmation
 ![Sequence Diagram 2: Reservation Confirmation](https://github.com/user-attachments/assets/d448add7-ec2c-4d06-96b2-2b5390b621c0)
-
+### Sequence Diagram 3: View Menu
 ![Sequence Diagram 3: View Menu](https://github.com/user-attachments/assets/a23aac24-ac82-4e00-8ebe-e89bc1d6ee4b)
-
+### Sequence Diagram 4: View Offers
 ![Sequence Diagram 4: View Offers](https://github.com/user-attachments/assets/edb7dea5-144d-4d49-b92a-0af36d94e2fb)
-
+### Sequence Diagram 5: Payment Processing
 ![Sequence Diagram 5: Payment Processing](https://github.com/user-attachments/assets/d38ba947-88d7-478a-b6aa-74b9641120f1)
 
 ## Component Diagram

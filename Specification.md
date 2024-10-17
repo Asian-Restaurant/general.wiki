@@ -4,20 +4,15 @@
 ![UseCaseDiagram](https://github.com/user-attachments/assets/0049c549-d5c1-4d72-8952-a35c46fed224)
 
 ### Use Case Scenarios
-- **UC1: Browse Menu**
-  Users can view the list of available dishes.
+- **UC1: Browse Menu**: users can view the list of available dishes.
 
-- **UC2: Place Order**
-  Users can add dishes to their cart and place an order.
+- **UC2: Place Order**: users can add dishes to their cart and place an order.
 
-- **UC3: Make Reservation**
-  Users can reserve a table for a specific date and time.
+- **UC3: Make Reservation**: users can reserve a table for a specific date and time.
 
-- **UC4: View Offers**
-  Users can view current promotions and discounts.
+- **UC4: View Offers**: users can view current promotions and discounts.
 
-- **UC5: Manage Menu**
-  Admin can add, update, or remove dishes from the menu.
+- **UC5: Manage Menu**: admin can add, update, or remove dishes from the menu.
 
 ## Activity Diagrams
 ### Activity Diagram 1: Order Placement

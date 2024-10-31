@@ -1,5 +1,3 @@
-# **AsianRestaurant: Architecture Overview**
-
 **Project Description:**
 AsianRestaurant is an integrated system designed to manage restaurant menus, orders, and reservations. It comprises three main components:
 - **Backend** — Server-side application that handles data processing and requests.

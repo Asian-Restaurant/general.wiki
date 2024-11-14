@@ -54,7 +54,7 @@
 ![Deployment Diagram](https://github.com/user-attachments/assets/4b83cd76-92f5-4d93-9b7b-0c8635a3638c)
 
 ## Database Schema using Entity-Relationship Diagram (ERD)
-![Database Schema (ERD)](https://github.com/user-attachments/assets/423d2b51-89f3-4a5c-b9b0-db2d967e5f11)
+![Database Schema (ERD)](https://github.com/user-attachments/assets/bc5d418a-1b0f-4894-8071-81423ae854c2)
 
 
 # Requirements Model and Use Case Registry

@@ -196,7 +196,7 @@
 **Пример запроса**:
 ```http
 GET /menu HTTP/1.1
-Host: yourapi.com
+Host: https://virtserver.swaggerhub.com/DianaMishkova/AsianRestaurant/1.0.0
 ```
 **Описание**: Возвращает список блюд в меню.
 
@@ -206,7 +206,7 @@ Host: yourapi.com
 **Пример запроса**:
 ```http
 POST /order/submit HTTP/1.1
-Host: yourapi.com
+Host: https://virtserver.swaggerhub.com/DianaMishkova/AsianRestaurant/1.0.0
 Content-Type: application/json
 
 {
@@ -228,7 +228,7 @@ Content-Type: application/json
 **Пример запроса**:
 ```http
 POST /menu/dish HTTP/1.1
-Host: yourapi.com
+Host: https://virtserver.swaggerhub.com/DianaMishkova/AsianRestaurant/1.0.0
 Authorization: Bearer {token}
 Content-Type: application/json
 
@@ -248,7 +248,7 @@ Content-Type: application/json
 **Пример запроса**:
 ```http
 PUT /order/update_status/123 HTTP/1.1
-Host: yourapi.com
+Host: https://virtserver.swaggerhub.com/DianaMishkova/AsianRestaurant/1.0.0
 Authorization: Bearer {token}
 Content-Type: application/json
 
@@ -265,7 +265,7 @@ Content-Type: application/json
 **Пример запроса**:
 ```http
 DELETE /menu/delete_dish/45 HTTP/1.1
-Host: yourapi.com
+Host: https://virtserver.swaggerhub.com/DianaMishkova/AsianRestaurant/1.0.0
 Authorization: Bearer {token}
 ```
 **Описание**: Удаляет блюдо из меню по указанному ID.

@@ -56,6 +56,9 @@
 ## Database Schema using Entity-Relationship Diagram (ERD)
 ![Database Schema (ERD)](https://github.com/user-attachments/assets/bc5d418a-1b0f-4894-8071-81423ae854c2)
 
+## EER Diagram
+![EER Diagram](https://github.com/user-attachments/assets/37952901-ef74-40d9-98f0-9d46eea209c5)
+
 
 # Requirements Model and Use Case Registry
 
